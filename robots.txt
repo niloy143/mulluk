@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mulluk.com/sitemap.xml
